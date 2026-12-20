@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hola, soy Sofía 👋
 
-<!--
-**sofiabarcos/sofiabarcos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Computación** en la Universidad de la República (Udelar), Uruguay.
 
-Here are some ideas to get you started:
+Me gusta resolver problemas reales con código: automatizar tareas, conectar sistemas mediante APIs y construir herramientas que le ahorren tiempo a la gente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Qué hice
+
+**Integración Tokko Broker → portal de propiedades.** Un servicio en Google Apps Script que consulta la API de un CRM inmobiliario, filtra las propiedades por agente, zona y estado, y las publica automáticamente en formato JSON.
+
+**Tarjetas de contacto digitales.** Tarjetas con NFC y código QR para un equipo de agentes inmobiliarios.
+
+### Qué estoy aprendiendo
+
+Desarrollo web (HTML, CSS, JavaScript) · Python · Bases de datos · APIs REST
+
+### Tecnologías
+
+JavaScript · Google Apps Script · Python · Git · JSON
