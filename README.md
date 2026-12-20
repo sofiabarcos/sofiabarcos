@@ -1,4 +1,4 @@
-## Hola, soy Sofía 👋
+## Hola, soy Sofía 
 
 Estudiante de **Ingeniería en Computación** en la Universidad de la República (Udelar), Uruguay.
 
